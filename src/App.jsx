@@ -4,7 +4,9 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 // Components Imports
 import Navbar from "./Nav.jsx"; 
 import Hero from "./Hero.jsx";       
-import About from "./About.jsx";     
+import About from "./About.jsx";   
+import Skill from "./Skill.jsx"; // Make sure file name spelling is exactly 'Contect.jsx'
+
 import Contact from "./Contect.jsx"; // Make sure file name spelling is exactly 'Contect.jsx'
 
 function App() {
@@ -18,6 +20,8 @@ function App() {
         
         {/* About Page */}
         <Route path="/about" element={<About />} />
+                <Route path="/skill" element={<Skill />} />
+
         
         {/* Contact Page */}
         <Route path="/contact" element={<Contact />} />
